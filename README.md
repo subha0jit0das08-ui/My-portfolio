@@ -1,6 +1,6 @@
 # My Portfolio & Frontend Web Projects
 
-A collection of responsive frontend web pages, user authentication flows, and portfolio templates built with vanilla **HTML5**, **CSS3**, and **JavaScript**.
+A collection of responsive frontend web pages, user authentication flows, and portfolio templates built with vanilla **HTML**, **CSS**, and **JavaScript**.
 
 ##  Repository Structure
 
@@ -10,7 +10,7 @@ portfolio/
 ├── home.css                # Styling, layout, and animations for the portfolio
 ├── home.js                 # Interactive UI scripts and dynamic behavior
 ├── background.jpg          # Main background visual asset
-└── full front/             # Complete multi-page frontend authentication & UI kit
+└── full front              # Complete multi-page frontend authentication & UI kit
     ├── home.html & home.css         . Homepage with navigation, cards & marquee showcase
     ├── login.html & login.css       . User login interface with glassmorphism styling
     ├── register.html & register.css . Account registration form
